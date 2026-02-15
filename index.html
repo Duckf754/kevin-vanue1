@@ -1,0 +1,346 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Kevin Wedding Venue - Demo</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="hero" id="home">
+    <nav class="navbar container">
+      <div class="brand">
+        <span class="brand-mark">KW</span>
+        <span class="brand-text">
+          <strong>KEVIN</strong>
+          <small>wedding venue</small>
+        </span>
+      </div>
+      <a class="nav-cta" href="#booking">Book Venue</a>
+    </nav>
+
+    <div class="hero-content container fade-in-up">
+      <div class="hero-logo" aria-label="Kevin wedding venue">
+        <span class="hero-logo-mark">KW</span>
+        <span class="hero-logo-text">
+          <strong>KEVIN</strong>
+          <small>wedding venue</small>
+        </span>
+      </div>
+      <p class="eyebrow">Modern Luxury Wedding Venue</p>
+      <h1>Celebrate Your Special Moment with Kevin Wedding Venue</h1>
+      <p class="hero-subheadline">
+        Venue eksklusif dengan fasilitas lengkap untuk mewujudkan acara pernikahan elegan,
+        hangat, dan berkesan.
+      </p>
+      <div class="hero-buttons">
+        <a class="btn btn-light" href="#packages">Lihat Paket</a>
+        <a class="btn btn-dark" href="#booking">Book Sekarang</a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="about section container fade-in-up" id="about">
+      <div class="section-heading">
+        <p class="eyebrow">Tentang Venue</p>
+        <h2>Detail Venue Yang Nyaman dan Berkelas</h2>
+      </div>
+      <p class="section-description">
+        Kevin Wedding Venue menghadirkan ruang perayaan dengan sentuhan modern luxury,
+        tim profesional, dan fleksibilitas konsep acara sesuai impian pasangan.
+      </p>
+
+      <div class="advantages-grid">
+        <article class="info-card">
+          <h3>Lokasi Strategis</h3>
+          <p>Mudah diakses dari pusat kota dan area utama.</p>
+        </article>
+        <article class="info-card">
+          <h3>Kapasitas Besar</h3>
+          <p>Tersedia area untuk acara intimate hingga grand wedding.</p>
+        </article>
+        <article class="info-card">
+          <h3>Parkir Luas</h3>
+          <p>Area parkir lega untuk kenyamanan seluruh tamu undangan.</p>
+        </article>
+        <article class="info-card">
+          <h3>Dekor Fleksibel</h3>
+          <p>Konsep dekor dapat disesuaikan tema pernikahan Anda.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="packages section" id="packages">
+      <div class="container">
+        <div class="section-heading fade-in-up">
+          <p class="eyebrow">Paket Wedding</p>
+          <h2>Pilih Paket Terbaik untuk Hari Bahagia Anda</h2>
+        </div>
+
+        <div class="package-grid">
+          <article class="package-card fade-in-up" data-package="Silver Package" data-guests="50" data-price="25000000">
+            <p class="card-label">Classic</p>
+            <h3>Silver Package</h3>
+            <p class="meta">50 pax</p>
+            <p class="price" data-price-text="25000000">Rp 25.000.000</p>
+            <button class="btn btn-primary choose-package">Pilih Paket</button>
+          </article>
+
+          <article class="package-card fade-in-up" data-package="Gold Package" data-guests="100" data-price="45000000">
+            <p class="card-label">Most Popular</p>
+            <h3>Gold Package</h3>
+            <p class="meta">100 pax</p>
+            <p class="price" data-price-text="45000000">Rp 45.000.000</p>
+            <button class="btn btn-primary choose-package">Pilih Paket</button>
+          </article>
+
+          <article class="package-card fade-in-up" data-package="Platinum Package" data-guests="200" data-price="75000000">
+            <p class="card-label">Signature</p>
+            <h3>Platinum Package</h3>
+            <p class="meta">200 pax</p>
+            <p class="price" data-price-text="75000000">Rp 75.000.000</p>
+            <button class="btn btn-primary choose-package">Pilih Paket</button>
+          </article>
+
+          <article class="package-card fade-in-up" data-package="Custom Package" data-guests="0" data-price="0">
+            <p class="card-label">Flexible</p>
+            <h3>Custom Package</h3>
+            <p class="meta">Hubungi Admin</p>
+            <p class="price">Harga Menyesuaikan</p>
+            <button class="btn btn-primary choose-package">Pilih Paket</button>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="theme-preview section container fade-in-up" id="themes">
+      <div class="section-heading">
+        <p class="eyebrow">Theme Preview</p>
+        <h2>Lihat Mood Acara Secara Instan</h2>
+      </div>
+      <p class="section-description">
+        Pilih gaya dekor untuk melihat perubahan nuansa warna website secara realtime saat presentasi ke client.
+      </p>
+
+      <div class="theme-controls">
+        <button type="button" class="theme-btn active" data-theme="luxury">Modern Luxury</button>
+        <button type="button" class="theme-btn" data-theme="classic">Classic Elegance</button>
+        <button type="button" class="theme-btn" data-theme="rustic">Rustic Garden</button>
+      </div>
+
+      <article class="theme-stage">
+        <p class="eyebrow stage-eyebrow">Preview Aktif</p>
+        <h3 id="themePreviewName">Modern Luxury</h3>
+        <p id="themePreviewDesc">
+          Dominasi orange premium dengan aksen hitam elegan, cocok untuk resepsi malam yang mewah.
+        </p>
+      </article>
+    </section>
+
+    <section class="estimator section" id="estimator">
+      <div class="container">
+        <div class="section-heading fade-in-up">
+          <p class="eyebrow">Wedding Cost Estimator</p>
+          <h2>Hitung Estimasi Biaya Secara Realtime</h2>
+        </div>
+
+        <div class="estimator-grid fade-in-up">
+          <div class="estimator-form">
+            <div class="field-group">
+              <label for="estimatorPackage">Paket Dasar</label>
+              <select id="estimatorPackage" name="estimatorPackage">
+                <option value="Silver Package">Silver Package - Rp 25.000.000</option>
+                <option value="Gold Package" selected>Gold Package - Rp 45.000.000</option>
+                <option value="Platinum Package">Platinum Package - Rp 75.000.000</option>
+                <option value="Custom Package">Custom Package - Hubungi Admin</option>
+              </select>
+            </div>
+
+            <div class="field-group">
+              <label for="estimatorGuests">Jumlah Tamu: <span id="estimatorGuestsValue">100</span> orang</label>
+              <input type="range" id="estimatorGuests" min="50" max="500" step="10" value="100" />
+            </div>
+
+            <div class="addon-list">
+              <p class="addon-title">Tambahan Layanan</p>
+              <label class="addon-item">
+                <input type="checkbox" class="estimator-addon" data-addon="Dekor Premium" data-price="8500000" />
+                Dekor Premium (+Rp 8.500.000)
+              </label>
+              <label class="addon-item">
+                <input type="checkbox" class="estimator-addon" data-addon="Photo & Video Cinematic" data-price="7000000" />
+                Photo & Video Cinematic (+Rp 7.000.000)
+              </label>
+              <label class="addon-item">
+                <input type="checkbox" class="estimator-addon" data-addon="Entertainment Live Music" data-price="5000000" />
+                Entertainment Live Music (+Rp 5.000.000)
+              </label>
+              <label class="addon-item">
+                <input type="checkbox" class="estimator-addon" data-addon="Wedding Organizer Full Day" data-price="6000000" />
+                Wedding Organizer Full Day (+Rp 6.000.000)
+              </label>
+            </div>
+          </div>
+
+          <aside class="estimator-summary">
+            <h3>Estimasi Anggaran</h3>
+            <p><strong>Paket:</strong> <span id="estimatorSummaryPackage">Gold Package</span></p>
+            <p><strong>Tamu:</strong> <span id="estimatorSummaryGuests">100 orang</span></p>
+            <p><strong>Add-on:</strong> <span id="estimatorSummaryAddons">Tanpa add-on</span></p>
+            <p class="estimator-total">Total Estimasi: <span id="estimatorTotal">Rp 45.000.000</span></p>
+            <p class="estimator-dp">Estimasi DP 30%: <span id="estimatorDP">Rp 13.500.000</span></p>
+            <button type="button" class="btn btn-primary full-width" id="applyEstimatorBtn">Gunakan ke Form Booking</button>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <section class="testimonials section container fade-in-up" id="testimonials">
+      <div class="section-heading">
+        <p class="eyebrow">Client Stories</p>
+        <h2>Testimoni Pasangan</h2>
+      </div>
+
+      <div class="testimonial-grid">
+        <article class="testimonial-card">
+          <p class="rating">★★★★★</p>
+          <p class="quote">“Tim Kevin Venue sangat rapi. Hari H kami berjalan lancar, dekor sesuai ekspektasi.”</p>
+          <h3>Nadia & Rizal</h3>
+          <p class="meta">Wedding Intimate - 120 tamu</p>
+        </article>
+
+        <article class="testimonial-card">
+          <p class="rating">★★★★★</p>
+          <p class="quote">“Simulasi biaya dan preview tema sangat membantu saat kami memilih paket.”</p>
+          <h3>Vina & Gilang</h3>
+          <p class="meta">Wedding Reception - 200 tamu</p>
+        </article>
+
+        <article class="testimonial-card">
+          <p class="rating">★★★★★</p>
+          <p class="quote">“Venue bersih, parkir luas, dan staff komunikatif. Keluarga kami puas.”</p>
+          <h3>Alya & Kevin</h3>
+          <p class="meta">Wedding Party - 300 tamu</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="booking section container" id="booking">
+      <div class="section-heading fade-in-up">
+        <p class="eyebrow">Form Booking</p>
+        <h2>Isi Data untuk Simulasi Booking</h2>
+      </div>
+
+      <form class="booking-form fade-in-up" id="bookingForm" novalidate>
+        <div class="field-group">
+          <label for="fullName">Nama Lengkap</label>
+          <input type="text" id="fullName" name="fullName" placeholder="Contoh: Kevin Santoso" required />
+          <small class="error-message"></small>
+        </div>
+
+        <div class="field-group">
+          <label for="whatsapp">Nomor WhatsApp</label>
+          <input type="tel" id="whatsapp" name="whatsapp" placeholder="08xxxxxxxxxx" required />
+          <small class="error-message"></small>
+        </div>
+
+        <div class="field-group">
+          <label for="eventDate">Tanggal Acara</label>
+          <input type="date" id="eventDate" name="eventDate" required />
+          <small class="error-message"></small>
+        </div>
+
+        <div class="field-group">
+          <label for="guestCount">Jumlah Tamu</label>
+          <input type="number" id="guestCount" name="guestCount" min="1" placeholder="Masukkan jumlah tamu" required />
+          <small class="error-message"></small>
+        </div>
+
+        <div class="field-group">
+          <label for="packageSelect">Pilih Paket</label>
+          <select id="packageSelect" name="packageSelect" required>
+            <option value="">-- Pilih Paket --</option>
+            <option value="Silver Package">Silver Package - Rp 25.000.000</option>
+            <option value="Gold Package">Gold Package - Rp 45.000.000</option>
+            <option value="Platinum Package">Platinum Package - Rp 75.000.000</option>
+            <option value="Custom Package">Custom Package - Hubungi Admin</option>
+          </select>
+          <small class="error-message"></small>
+        </div>
+
+        <div class="field-group full-width">
+          <label for="paymentMethod">Metode Pembayaran</label>
+          <select id="paymentMethod" name="paymentMethod" required>
+            <option value="">-- Pilih Metode Pembayaran --</option>
+            <option value="Transfer Bank (BCA/BRI/Mandiri)">Transfer Bank (BCA/BRI/Mandiri)</option>
+            <option value="QRIS">QRIS</option>
+            <option value="E-Wallet (OVO/DANA/GoPay)">E-Wallet (OVO/DANA/GoPay)</option>
+            <option value="Kartu Kredit/Debit">Kartu Kredit/Debit</option>
+            <option value="Tunai di Venue">Tunai di Venue</option>
+          </select>
+          <small class="error-message"></small>
+        </div>
+
+        <div class="booking-estimate full-width" id="bookingEstimate">
+          <p><strong>Paket Terpilih:</strong> <span id="selectedPackageText">Belum dipilih</span></p>
+          <p><strong>Estimasi Harga:</strong> <span id="estimatedPriceText">-</span></p>
+        </div>
+
+        <button type="submit" class="btn btn-dark full-width">Lanjut ke Pembayaran</button>
+      </form>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-content">
+      <div>
+        <h3>Kevin Wedding Venue</h3>
+        <p>Jl.Ahmad yani, Banjar baru</p>
+      </div>
+      <div>
+        <h4>Kontak</h4>
+        <p>WhatsApp: +62 858-2430-625</p>
+      </div>
+      <div>
+        <h4>Sosial Media</h4>
+        <p>Instagram: @kevinvenue</p>
+        <p>TikTok: @kevinvenue</p>
+      </div>
+    </div>
+    <p class="copyright">&copy; 2026 Muhammad Arsyad. All rights reserved.</p>
+  </footer>
+
+  <div class="modal" id="paymentModal" aria-hidden="true" role="dialog" aria-modal="true">
+    <div class="modal-overlay" data-close-modal></div>
+    <div class="modal-content">
+      <button class="modal-close" type="button" data-close-modal aria-label="Tutup">&times;</button>
+      <div id="paymentStepSummary">
+        <h3>Ringkasan Booking</h3>
+        <div class="summary-box" id="bookingSummary"></div>
+        <button type="button" class="btn btn-primary full-width" id="simulatePayBtn">Simulasi Bayar Sekarang</button>
+      </div>
+
+      <div id="paymentStepLoading" class="hidden center-content">
+        <div class="loader"></div>
+        <p>Memproses simulasi pembayaran...</p>
+      </div>
+
+      <div id="paymentStepSuccess" class="hidden">
+        <h3>✅ Pembayaran Berhasil</h3>
+        <div class="summary-box" id="successSummary"></div>
+        <a id="waConfirmBtn" class="btn btn-dark full-width" href="https://wa.me/628582430625" target="_blank" rel="noopener">
+          Kirim Konfirmasi ke WhatsApp
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <div class="floating-notice" id="floatingNotice" aria-live="polite"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
